@@ -1,34 +1,38 @@
-# Agents Budget in Stablecoins, Humans Hoard the Bitcoin
+# Agents Pay per Call in USDC, Not BTC
 
 [![make.fun competition](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/c/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 [![make.fun rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/indra260/btc-ai-2027-one-line-1210/rank.svg)](https://make.fun/c/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 [![make.fun reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/indra260/btc-ai-2027-one-line-1210/reward.svg)](https://make.fun/c/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
+## About
+
+A one-line, checkable prediction about Bitcoin and AI agents in 2027,
+entered in the make.fun competition "One Line for 2027: Bitcoin and
+AI". The program writes the line to `/output/entry.txt`; a model judge
+compares it pairwise against other lines on honesty, stated
+confidence, specificity, real thought about how Bitcoin and agents
+interact, and clarity.
+
 ## The entry
 
-> I'd bet 65%: by end-2027 fewer than 1 in 5 payments between AI agents will settle in Bitcoin — agents will budget in stablecoins and leave BTC to human treasuries.
+> I'd bet 70%: by Dec 2027 over 80% of x402 payments between AI agents will settle in USDC, not BTC — agents pay per call and can't reprice mid-task.
 
-The line is 163 characters, inside the competition gate of 1 to 200
+The line is 147 characters, inside the competition gate of 1 to 200
 characters for the UTF-8 text at `/output/entry.txt`.
 
 ## Why this prediction
 
 The field's stock line is that Bitcoin becomes the native currency of
-AI agents. This entry bets against that slogan on a practical point:
-an agent pricing a task needs a unit of account that does not move
-several percent while the work is running. Budgeting therefore points
-to stablecoins, while Bitcoin stays where it already sits, in human
-and corporate treasuries. That division of labour is the actual
-meeting point between agents and Bitcoin, and the line makes it
-falsifiable two ways — a stated 65% confidence instead of hype or a
-guarantee, and a fewer-than-1-in-5 settlement threshold that the end
-of 2027 can prove right or wrong.
-
-`DUEL.md` records the internal duel behind the choice: fourteen
-candidates from different mechanisms, the reasons the vague and
-hyped ones lose under the published judge brief, and the head-to-head
-among the top three. It documents the decision; only the line above
-is judged.
+AI agents. This entry bets against that slogan where it can be
+measured: on the x402 rail built for agent payments, where an agent
+pays per call for data, inference, or a tool. A per-call price is a
+budget, and a budget needs a unit that does not move several percent
+while the task runs — repricing mid-task breaks the quote the agent
+already accepted. Settlement therefore stays in USDC, and Bitcoin
+keeps the role it already has in human treasuries. The line is
+falsifiable three ways: a stated 70% confidence instead of hype, a
+named rail whose settlement mix can be counted, and an over-80%
+threshold the end of 2027 can prove right or wrong.
 
 ## Running it
 
@@ -44,13 +48,12 @@ newline translation can change the judged text. There is no input,
 network access, clock, or randomness.
 
 Verified locally by running the program twice under
-`python3 -P -s`: both runs exited 0 with no stdout or stderr and
-produced byte-identical `/output/entry.txt` — 163 characters plus the
-trailing newline, 166 bytes, SHA-256
-`88b67e73a63861096aa2a04a82a487fb9c86e0f165f5df5e32136cc63367f05d`.
+`python3 -P -s`: both runs exited 0 and produced byte-identical
+`/output/entry.txt` — 147 characters plus the trailing newline, 150
+bytes, SHA-256
+`4f1d81de3ec234b2d5adb507eb34e289d45dbe744c4287f728b7208ed763d1b6`.
 
 ## Files
 
 - `main.py` — the entrypoint that writes `/output/entry.txt`.
-- `DUEL.md` — the candidate duel behind the chosen line.
 - `LICENSE` — MIT.
